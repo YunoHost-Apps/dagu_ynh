@@ -7,7 +7,7 @@ name = "Dagu"
 description.en = "Cron alternative that comes with a Web UI"
 description.fr = "Alternative à Cron fournie avec une interface utilisateur Web"
 
-version = "2.28.1~ynh1"
+version = "2.30.1~ynh1"
 
 maintainers = []
 
@@ -44,12 +44,12 @@ ram.runtime = "50M"
 
     [resources.sources.main]
     in_subdir = false
-    amd64.url = "https://github.com/dagucloud/dagu/releases/download/v2.28.1/dagu_2.28.1_linux_amd64.tar.gz"
-    amd64.sha256 = "f7139a4144a5f5c1691f1490096480fca8abc0cf8b45827ac04ab8935a7365de"
-    arm64.url = "https://github.com/dagucloud/dagu/releases/download/v2.28.1/dagu_2.28.1_linux_arm64.tar.gz"
-    arm64.sha256 = "b30a8278d746eebdc897bb8a30e31e0da72ba3e55747d024f3fe40fddaa32167"
-    armhf.url = "https://github.com/dagucloud/dagu/releases/download/v2.28.1/dagu_2.28.1_linux_armv7.tar.gz"
-    armhf.sha256 = "83ae4ddbbb1b382de1c5eb4d832bb2c370abc67a6fd3432915ef4aef8df824ef"
+    amd64.url = "https://github.com/dagucloud/dagu/releases/download/v2.30.1/dagu_2.30.1_linux_amd64.tar.gz"
+    amd64.sha256 = "c50565efcde0bb29f322046315f4b8bb4fc36c6e1685f581e5fb9e307de8664e"
+    arm64.url = "https://github.com/dagucloud/dagu/releases/download/v2.30.1/dagu_2.30.1_linux_arm64.tar.gz"
+    arm64.sha256 = "5d53bfab3fec0df4ac62ae75db32e79daed05b0a449e9f35f03d63e1338a9c96"
+    armhf.url = "https://github.com/dagucloud/dagu/releases/download/v2.30.1/dagu_2.30.1_linux_armv7.tar.gz"
+    armhf.sha256 = "ccbd0d649090a3ffcef91c0a219c8acecfa21304c16054b5f8f411ea2e2fd701"
 
     autoupdate.strategy = "latest_github_release"
     autoupdate.asset.amd64 = "^dagu_.*_linux_amd64.tar.gz$"
